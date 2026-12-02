@@ -327,15 +327,18 @@
       "first": "2025-11-09T21:27:46Z"
     },
     "indexer": {
-      "stamp": "2026-11-27T13:27:34Z",
-      "commits": 23,
+      "stamp": "2026-12-01T19:30:32Z",
+      "commits": 29,
       "langs": [
         "Java",
-        "HTML",
-        "PowerShell"
+        "PowerShell",
+        "HTML"
       ],
-      "months": {"2026-11": 23},
-      "last": "2026-11-27T13:21:11Z",
+      "months": {
+        "2026-11": 23,
+        "2026-12": 6
+      },
+      "last": "2026-12-01T19:30:16Z",
       "first": "2026-11-14T21:21:16Z"
     },
     "quant": {

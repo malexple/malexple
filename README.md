@@ -341,13 +341,13 @@
 
 <!-- STATS_START -->
 
-**Проектов:** 49 · **Коммитов всего:** 928 · **Активных за 30 дн.:** 7 · **В среднем:** 49 коммитов в месяц
+**Проектов:** 49 · **Коммитов всего:** 934 · **Активных за 30 дн.:** 7 · **В среднем:** 50 коммитов в месяц
 
 #### 📅 По месяцам
 
 | Месяц | Новых проектов | Коммитов | Активных проектов |
 |-------|----------------|----------|-------------------|
-| 2026-12 | 0 | 0 | 0 |
+| 2026-12 | 0 | 6 | 1 |
 | 2026-11 | 5 | 128 | 7 |
 | 2026-10 | 6 | 75 | 11 |
 | 2026-09 | 7 | 63 | 9 |
@@ -365,14 +365,14 @@ xychart-beta
     title "Коммиты по месяцам"
     x-axis ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "Коммитов" 0 --> 141
-    bar [33, 5, 45, 21, 0, 33, 78, 107, 63, 75, 128, 0]
+    bar [33, 5, 45, 21, 0, 33, 78, 107, 63, 75, 128, 6]
 ```
 
 #### 🗂 Все проекты
 
 | Проект | Тема | Стек | Создан | Изменён | Коммитов | Статус | ⚡ |
 |--------|------|------|--------|---------|----------|--------|----|
-| [**indexer**](https://github.com/malexple/indexer) | — | Java, HTML, PowerShell | 15.11.2026 | 27.11.2026 | 23 | 🟢 активен | — |
+| [**indexer**](https://github.com/malexple/indexer) | — | Java, PowerShell, HTML | 15.11.2026 | 01.12.2026 | 29 | 🟢 активен | — |
 | [**manuscriptium**](https://github.com/malexple/manuscriptium) | — | Java, CSS | 09.11.2026 | 26.11.2026 | 78 | 🟢 активен | — |
 | [**malexple-blog**](https://github.com/malexple/malexple-blog) | — | HTML, CSS, JavaScript | 06.08.2024 | 23.11.2026 | 153 | 🟢 активен | — |
 | [**scan-project**](https://github.com/malexple/scan-project) | — | Java | 13.11.2026 | 13.11.2026 | 5 | 🟢 активен | — |
@@ -393,7 +393,7 @@ xychart-beta
 | [**keepasshttp2-browser**](https://github.com/malexple/keepasshttp2-browser) | — | TypeScript, HTML | 22.09.2026 | 24.09.2026 | 3 | 🟡 затишье | — |
 | [**keepasshttp2**](https://github.com/malexple/keepasshttp2) | — | C#, Python, PowerShell | 19.09.2026 | 24.09.2026 | 22 | 🟡 затишье | — |
 | [**moon**](https://github.com/malexple/moon) | — | Python | 13.09.2026 | 13.09.2026 | 2 | 🟡 затишье | — |
-| [**fondoscan**](https://github.com/malexple/fondoscan) | — | Java, Dockerfile | 02.09.2026 | 02.09.2026 | 5 | 🟡 затишье | — |
+| [**fondoscan**](https://github.com/malexple/fondoscan) | — | Java, Dockerfile | 02.09.2026 | 02.09.2026 | 5 | ⚪ заморожен | — |
 | [**alifba**](https://github.com/malexple/alifba) | — | Assembly | 12.08.2026 | 12.08.2026 | 13 | ⚪ заморожен | — |
 | [**ellochka-zig**](https://github.com/malexple/ellochka-zig) | — | Zig | 04.08.2026 | 11.08.2026 | 58 | ⚪ заморожен | — |
 | [**wiremock-js-extension**](https://github.com/malexple/wiremock-js-extension) | — | Java, ANTLR | 24.07.2026 | 02.08.2026 | 20 | ⚪ заморожен | — |
