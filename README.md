@@ -341,7 +341,7 @@
 
 <!-- STATS_START -->
 
-**Проектов:** 49 · **Коммитов всего:** 939 · **Активных за 30 дн.:** 5 · **В среднем:** 50 коммитов в месяц
+**Проектов:** 49 · **Коммитов всего:** 939 · **Активных за 30 дн.:** 4 · **В среднем:** 50 коммитов в месяц
 
 #### 📅 По месяцам
 
@@ -376,7 +376,7 @@ xychart-beta
 | [**manuscriptium**](https://github.com/malexple/manuscriptium) | — | Java, CSS | 09.11.2026 | 26.11.2026 | 78 | 🟢 активен | — |
 | [**malexple-blog**](https://github.com/malexple/malexple-blog) | — | HTML, CSS, JavaScript | 06.08.2024 | 23.11.2026 | 153 | 🟢 активен | — |
 | [**scan-project**](https://github.com/malexple/scan-project) | — | Java | 13.11.2026 | 13.11.2026 | 5 | 🟢 активен | — |
-| [**dragon**](https://github.com/malexple/dragon) | — | Python | 07.11.2026 | 11.11.2026 | 5 | 🟢 активен | — |
+| [**dragon**](https://github.com/malexple/dragon) | — | Python | 07.11.2026 | 11.11.2026 | 5 | 🟡 затишье | — |
 | [**vetrogenerator**](https://github.com/malexple/vetrogenerator) | Эксперименты | Python, Shell | 02.11.2026 | 06.11.2026 | 9 | 🟡 затишье | 3636.45x 🟢🟢🟢 |
 | [**solomon-seal**](https://github.com/malexple/solomon-seal) | — | Java | 01.07.2026 | 03.11.2026 | 17 | 🟡 затишье | — |
 | [**book-metadata-service**](https://github.com/malexple/book-metadata-service) | Метаданные книг | Java, HTML, Python | 31.08.2026 | 26.10.2026 | 27 | 🟡 затишье | 0.80x 🟡 |
