@@ -341,13 +341,13 @@
 
 <!-- STATS_START -->
 
-**Проектов:** 49 · **Коммитов всего:** 939 · **Активных за 30 дн.:** 3 · **В среднем:** 50 коммитов в месяц
+**Проектов:** 50 · **Коммитов всего:** 949 · **Активных за 30 дн.:** 6 · **В среднем:** 51 коммитов в месяц
 
 #### 📅 По месяцам
 
 | Месяц | Новых проектов | Коммитов | Активных проектов |
 |-------|----------------|----------|-------------------|
-| 2026-12 | 0 | 11 | 1 |
+| 2026-12 | 1 | 21 | 4 |
 | 2026-11 | 5 | 128 | 7 |
 | 2026-10 | 6 | 75 | 11 |
 | 2026-09 | 7 | 63 | 9 |
@@ -365,13 +365,16 @@ xychart-beta
     title "Коммиты по месяцам"
     x-axis ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "Коммитов" 0 --> 141
-    bar [33, 5, 45, 21, 0, 33, 78, 107, 63, 75, 128, 11]
+    bar [33, 5, 45, 21, 0, 33, 78, 107, 63, 75, 128, 21]
 ```
 
 #### 🗂 Все проекты
 
 | Проект | Тема | Стек | Создан | Изменён | Коммитов | Статус | ⚡ |
 |--------|------|------|--------|---------|----------|--------|----|
+| [**sferapi**](https://github.com/malexple/sferapi) | — | Java, Python | 15.12.2026 | 15.12.2026 | 8 | 🟢 активен | — |
+| [**wiremock-js-extension**](https://github.com/malexple/wiremock-js-extension) | — | Java, ANTLR | 24.07.2026 | 15.12.2026 | 21 | 🟢 активен | — |
+| [**web-wiremock**](https://github.com/malexple/web-wiremock) | Инструменты тестирования | JavaScript, Java, HTML | 13.03.2026 | 15.12.2026 | 30 | 🟢 активен | 1.19x 🟢 |
 | [**indexer**](https://github.com/malexple/indexer) | — | Java, PowerShell, HTML | 15.11.2026 | 08.12.2026 | 34 | 🟢 активен | — |
 | [**manuscriptium**](https://github.com/malexple/manuscriptium) | — | Java, CSS | 09.11.2026 | 26.11.2026 | 78 | 🟢 активен | — |
 | [**malexple-blog**](https://github.com/malexple/malexple-blog) | — | HTML, CSS, JavaScript | 06.08.2024 | 23.11.2026 | 153 | 🟢 активен | — |
@@ -380,7 +383,6 @@ xychart-beta
 | [**vetrogenerator**](https://github.com/malexple/vetrogenerator) | Эксперименты | Python, Shell | 02.11.2026 | 06.11.2026 | 9 | 🟡 затишье | 3636.45x 🟢🟢🟢 |
 | [**solomon-seal**](https://github.com/malexple/solomon-seal) | — | Java | 01.07.2026 | 03.11.2026 | 17 | 🟡 затишье | — |
 | [**book-metadata-service**](https://github.com/malexple/book-metadata-service) | Метаданные книг | Java, HTML, Python | 31.08.2026 | 26.10.2026 | 27 | 🟡 затишье | 0.80x 🟡 |
-| [**web-wiremock**](https://github.com/malexple/web-wiremock) | Инструменты тестирования | JavaScript, Java, HTML | 13.03.2026 | 26.10.2026 | 29 | 🟡 затишье | 1.19x 🟢 |
 | [**neuro-larynx**](https://github.com/malexple/neuro-larynx) | Нейронаука и биомеханика | Java, Python | 22.10.2026 | 26.10.2026 | 6 | 🟡 затишье | 2.36x 🟢 |
 | [**neuro-worm**](https://github.com/malexple/neuro-worm) | — | Java | 17.10.2026 | 21.10.2026 | 28 | 🟡 затишье | — |
 | [**soundbox**](https://github.com/malexple/soundbox) | — | Java | 18.10.2026 | 19.10.2026 | 7 | 🟡 затишье | — |
@@ -396,7 +398,6 @@ xychart-beta
 | [**fondoscan**](https://github.com/malexple/fondoscan) | — | Java, Dockerfile | 02.09.2026 | 02.09.2026 | 5 | ⚪ заморожен | — |
 | [**alifba**](https://github.com/malexple/alifba) | — | Assembly | 12.08.2026 | 12.08.2026 | 13 | ⚪ заморожен | — |
 | [**ellochka-zig**](https://github.com/malexple/ellochka-zig) | — | Zig | 04.08.2026 | 11.08.2026 | 58 | ⚪ заморожен | — |
-| [**wiremock-js-extension**](https://github.com/malexple/wiremock-js-extension) | — | Java, ANTLR | 24.07.2026 | 02.08.2026 | 20 | ⚪ заморожен | — |
 | [**ai-proxy**](https://github.com/malexple/ai-proxy) | — | Java, Dockerfile | 09.07.2026 | 12.07.2026 | 15 | ⚪ заморожен | — |
 | [**bdoc-editor**](https://github.com/malexple/bdoc-editor) | — | Java, CSS | 03.07.2026 | 08.07.2026 | 43 | ⚪ заморожен | — |
 | [**sopds**](https://github.com/malexple/sopds) | — | HTML, Java, CSS | 10.11.2025 | 12.06.2026 | 41 | ⚪ заморожен | — |
