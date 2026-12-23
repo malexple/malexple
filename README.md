@@ -341,7 +341,7 @@
 
 <!-- STATS_START -->
 
-**Проектов:** 50 · **Коммитов всего:** 981 · **Активных за 30 дн.:** 6 · **В среднем:** 53 коммитов в месяц
+**Проектов:** 50 · **Коммитов всего:** 981 · **Активных за 30 дн.:** 5 · **В среднем:** 53 коммитов в месяц
 
 #### 📅 По месяцам
 
@@ -377,7 +377,7 @@ xychart-beta
 | [**wiremock-js-extension**](https://github.com/malexple/wiremock-js-extension) | — | Java, ANTLR | 24.07.2026 | 15.12.2026 | 21 | 🟢 активен | — |
 | [**indexer**](https://github.com/malexple/indexer) | — | Java, PowerShell, HTML | 15.11.2026 | 08.12.2026 | 34 | 🟢 активен | — |
 | [**manuscriptium**](https://github.com/malexple/manuscriptium) | — | Java, CSS | 09.11.2026 | 26.11.2026 | 78 | 🟢 активен | — |
-| [**malexple-blog**](https://github.com/malexple/malexple-blog) | — | HTML, CSS, JavaScript | 06.08.2024 | 23.11.2026 | 153 | 🟢 активен | — |
+| [**malexple-blog**](https://github.com/malexple/malexple-blog) | — | HTML, CSS, JavaScript | 06.08.2024 | 23.11.2026 | 153 | 🟡 затишье | — |
 | [**scan-project**](https://github.com/malexple/scan-project) | — | Java | 13.11.2026 | 13.11.2026 | 5 | 🟡 затишье | — |
 | [**dragon**](https://github.com/malexple/dragon) | — | Python | 07.11.2026 | 11.11.2026 | 5 | 🟡 затишье | — |
 | [**vetrogenerator**](https://github.com/malexple/vetrogenerator) | Эксперименты | Python, Shell | 02.11.2026 | 06.11.2026 | 9 | 🟡 затишье | 3636.45x 🟢🟢🟢 |
@@ -391,9 +391,9 @@ xychart-beta
 | [**scan-ocr**](https://github.com/malexple/scan-ocr) | — | Java | 15.10.2026 | 15.10.2026 | 1 | 🟡 затишье | — |
 | [**docker-secret-launcher**](https://github.com/malexple/docker-secret-launcher) | — | Java | 06.10.2026 | 06.10.2026 | 3 | 🟡 затишье | — |
 | [**nomad**](https://github.com/malexple/nomad) | — | Java, Kotlin | 30.09.2026 | 01.10.2026 | 10 | 🟡 затишье | — |
-| [**keepass-copy-key**](https://github.com/malexple/keepass-copy-key) | — | C#, PowerShell | 24.09.2026 | 24.09.2026 | 10 | 🟡 затишье | — |
-| [**keepasshttp2-browser**](https://github.com/malexple/keepasshttp2-browser) | — | TypeScript, HTML | 22.09.2026 | 24.09.2026 | 3 | 🟡 затишье | — |
-| [**keepasshttp2**](https://github.com/malexple/keepasshttp2) | — | C#, Python, PowerShell | 19.09.2026 | 24.09.2026 | 22 | 🟡 затишье | — |
+| [**keepass-copy-key**](https://github.com/malexple/keepass-copy-key) | — | C#, PowerShell | 24.09.2026 | 24.09.2026 | 10 | ⚪ заморожен | — |
+| [**keepasshttp2-browser**](https://github.com/malexple/keepasshttp2-browser) | — | TypeScript, HTML | 22.09.2026 | 24.09.2026 | 3 | ⚪ заморожен | — |
+| [**keepasshttp2**](https://github.com/malexple/keepasshttp2) | — | C#, Python, PowerShell | 19.09.2026 | 24.09.2026 | 22 | ⚪ заморожен | — |
 | [**moon**](https://github.com/malexple/moon) | — | Python | 13.09.2026 | 13.09.2026 | 2 | ⚪ заморожен | — |
 | [**fondoscan**](https://github.com/malexple/fondoscan) | — | Java, Dockerfile | 02.09.2026 | 02.09.2026 | 5 | ⚪ заморожен | — |
 | [**alifba**](https://github.com/malexple/alifba) | — | Assembly | 12.08.2026 | 12.08.2026 | 13 | ⚪ заморожен | — |
