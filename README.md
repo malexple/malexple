@@ -341,7 +341,7 @@
 
 <!-- STATS_START -->
 
-**Проектов:** 51 · **Коммитов всего:** 997 · **Активных за 30 дн.:** 6 · **В среднем:** 55 коммитов в месяц
+**Проектов:** 51 · **Коммитов всего:** 997 · **Активных за 30 дн.:** 5 · **В среднем:** 55 коммитов в месяц
 
 #### 📅 По месяцам
 
@@ -377,7 +377,7 @@ xychart-beta
 | [**sferapi**](https://github.com/malexple/sferapi) | — | Java, Python | 15.12.2026 | 20.12.2026 | 39 | 🟢 активен | — |
 | [**wiremock-js-extension**](https://github.com/malexple/wiremock-js-extension) | — | Java, ANTLR | 24.07.2026 | 15.12.2026 | 21 | 🟢 активен | — |
 | [**indexer**](https://github.com/malexple/indexer) | — | Java, PowerShell, HTML | 15.11.2026 | 08.12.2026 | 34 | 🟢 активен | — |
-| [**manuscriptium**](https://github.com/malexple/manuscriptium) | — | Java, CSS | 09.11.2026 | 26.11.2026 | 78 | 🟢 активен | — |
+| [**manuscriptium**](https://github.com/malexple/manuscriptium) | — | Java, CSS | 09.11.2026 | 26.11.2026 | 78 | 🟡 затишье | — |
 | [**malexple-blog**](https://github.com/malexple/malexple-blog) | — | HTML, CSS, JavaScript | 06.08.2024 | 23.11.2026 | 153 | 🟡 затишье | — |
 | [**scan-project**](https://github.com/malexple/scan-project) | — | Java | 13.11.2026 | 13.11.2026 | 5 | 🟡 затишье | — |
 | [**dragon**](https://github.com/malexple/dragon) | — | Python | 07.11.2026 | 11.11.2026 | 5 | 🟡 затишье | — |
