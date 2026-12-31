@@ -391,7 +391,7 @@ xychart-beta
 | [**sysmon**](https://github.com/malexple/sysmon) | — | Java | 19.09.2026 | 15.10.2026 | 15 | 🟡 затишье | — |
 | [**scan-ocr**](https://github.com/malexple/scan-ocr) | — | Java | 15.10.2026 | 15.10.2026 | 1 | 🟡 затишье | — |
 | [**docker-secret-launcher**](https://github.com/malexple/docker-secret-launcher) | — | Java | 06.10.2026 | 06.10.2026 | 3 | 🟡 затишье | — |
-| [**nomad**](https://github.com/malexple/nomad) | — | Java, Kotlin | 30.09.2026 | 01.10.2026 | 10 | 🟡 затишье | — |
+| [**nomad**](https://github.com/malexple/nomad) | — | Java, Kotlin | 30.09.2026 | 01.10.2026 | 10 | ⚪ заморожен | — |
 | [**keepass-copy-key**](https://github.com/malexple/keepass-copy-key) | — | C#, PowerShell | 24.09.2026 | 24.09.2026 | 10 | ⚪ заморожен | — |
 | [**keepasshttp2-browser**](https://github.com/malexple/keepasshttp2-browser) | — | TypeScript, HTML | 22.09.2026 | 24.09.2026 | 3 | ⚪ заморожен | — |
 | [**keepasshttp2**](https://github.com/malexple/keepasshttp2) | — | C#, Python, PowerShell | 19.09.2026 | 24.09.2026 | 22 | ⚪ заморожен | — |
